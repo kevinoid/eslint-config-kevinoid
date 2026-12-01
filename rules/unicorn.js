@@ -82,9 +82,6 @@ export default {
     // To help distinguish comment lines from non-comment lines.
     "unicorn/no-asterisk-prefix-in-documentation-comments": "off",
 
-    // allow the use of hexadecimal escapes
-    "unicorn/no-hex-escape": "off",
-
     // allow negated conditions
     "unicorn/no-negated-condition": "off",
 
