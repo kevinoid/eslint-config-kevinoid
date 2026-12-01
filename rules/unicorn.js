@@ -189,9 +189,6 @@ export default {
     // btoa(), and Buffer base64 conversions.
     "unicorn/prefer-uint8array-base64": "error",
 
-    // don't prevent common abbreviations
-    "unicorn/prevent-abbreviations": "off",
-
     // enforce a consistent style for single-line block comments.
     "unicorn/single-line-block-comment-style": ["error", "single-line"],
 
