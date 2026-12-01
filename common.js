@@ -36,6 +36,8 @@ const {
   // remove undesirable deprecated rules
   "no-return-await": noReturnAwait,
   "prefer-reflect": preferReflect,
+  "require-jsdoc": requireJsdoc,
+  "valid-jsdoc": validJsdoc,
   "import/imports-first": importsFirst,
 
   // remove rules replaced by @stylistic/list-style

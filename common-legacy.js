@@ -46,6 +46,8 @@ const {
   // remove undesirable deprecated rules
   "no-return-await": noReturnAwait,
   "prefer-reflect": preferReflect,
+  "require-jsdoc": requireJsdoc,
+  "valid-jsdoc": validJsdoc,
 
   // remove rules replaced by @stylistic/list-style
   "@stylistic/array-bracket-newline": stylisticArrayBracketNewline,
