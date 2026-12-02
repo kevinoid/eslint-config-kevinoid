@@ -67,12 +67,20 @@ const {
 // https://eslint.style/guide/config-presets#configuration-factory
 const stylisticCustomized = stylistic.configs.customize({ "semi": true });
 
+// Remove config for deprecated no-process-exit rule
+const {
+  "no-process-exit": noProcessExit,
+  ...unicornRules
+} = unicorn.configs.recommended.rules;
 const {
   // eslint-plugin-unicorn sets globals.builtins, which are not necessarily
   // supported in legacy environments
   "languageOptions": unicornLanguageOptions,
   ...unicornConfig
-} = unicorn.configs.recommended;
+} = {
+  ...unicorn.configs.recommended,
+  "rules": unicornRules
+};
 
 export default [
   {

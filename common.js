@@ -78,6 +78,16 @@ const airbnbRulesWithReplacements = replaceRulePrefixes(airbnbRules, {
 // https://eslint.style/guide/config-presets#configuration-factory
 const stylisticCustomized = stylistic.configs.customize({ "semi": true });
 
+// Remove config for deprecated no-process-exit rule
+const {
+  "no-process-exit": noProcessExit,
+  ...unicornRules
+} = unicorn.configs.recommended.rules;
+const unicornConfig = {
+  ...unicorn.configs.recommended,
+  "rules": unicornRules
+};
+
 export default [
   {
     "name": "ESLint recommended",
@@ -110,7 +120,7 @@ export default [
     "rules": warnToError(regexpConfigs["flat/all"].rules)
   },
 
-  unicorn.configs.recommended,
+  unicornConfig,
 
   // ESLint built-in rules
   rulesEs6,
