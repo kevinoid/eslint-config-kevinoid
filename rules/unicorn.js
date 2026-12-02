@@ -95,6 +95,11 @@ export default {
     // is never upgraded to non-holey <https://youtu.be/m9cTaYI95Zc?t=770>
     "unicorn/no-new-array": "error",
 
+    // disallow process.exit() using n/no-process-exit, which is more
+    // conventional (recommended in no-process-exit docs and metadata) and
+    // doesn't consider the presence of a shebang in the file.
+    "unicorn/no-process-exit": "off",
+
     // allow parameters that receive the same value at every call
     // although the code can currently be simplified, the parameter may be
     // useful for readability at the call site or future expected uses.
